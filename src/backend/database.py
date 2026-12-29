@@ -180,6 +180,8 @@ initial_activities = {
     }
 }
 
+
+
 initial_teachers = [
     {
         "username": "mrodriguez",
